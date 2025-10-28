@@ -1,0 +1,1 @@
+<xml xmlns="https://developers.google.com/blockly/xml"><variables></variables><block type="pxt-on-start" id="yM!SCfJHZBJk/MB.re}o" x="0" y="0"></block><block type="device_forever" id="u[BZShb8zk3ZQ]}wPhx+" x="205" y="0"></block><block type="device_button_event" id="2BUj6np9!]a+NE3G#%6]" x="163" y="180"><field name="NAME">Button.A</field></block></xml>
